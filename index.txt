@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sunil Chopra, Mortgage Agent (Level 2) | Brampton and GTA Mortgages</title>
+<meta name="description" content="Mortgage help in Brampton and the GTA from Sunil Chopra, Mortgage Agent (Level 2) with Mortgage Architects. Clear options, honest guidance, free consultation. Call or WhatsApp 437-220-9530.">
+<meta name="theme-color" content="#1f1b18">
+<meta name="color-scheme" content="light">
+<meta property="og:title" content="Sunil Chopra, Mortgage Agent (Level 2)">
+<meta property="og:description" content="Experience and Honest Advice. Mortgage help in Brampton and the GTA. Call or WhatsApp 437-220-9530.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sunil-mortgage.github.io/website/">
+<meta property="og:image" content="https://sunil-mortgage.github.io/website/house.jpg">
+<meta property="og:image:alt" content="A family home in a quiet suburban neighbourhood">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://sunil-mortgage.github.io/website/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f1b18'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' font-weight='700' fill='%23d4ad57' text-anchor='middle'%3ESC%3C/text%3E%3C/svg%3E">
+<!-- House photo: Pexels photo 259593 (by Pixabay), free to use under the Pexels licence. -->
+<style>
+  :root {
+    --ink: #1f1b18;
+    --ink-2: #2a2521;
+    --ink-3: #38312b;
+    --gold: #d4ad57;
+    --gold-2: #e6c77e;
+    --gold-deep: #a9832f;
+    --gold-soft: #f3e6c4;
+    --cream: #faf6ee;
+    --cream-2: #f3ecdf;
+    --card: #fffdf9;
+    --line: #e9dfca;
+    --text: #2a2522;
+    --muted: #665c54;
+    --on-dark: #f6efe2;
+    --on-dark-muted: #c9bba6;
+    --wa: #1f9a52;
+    --wa-deep: #187c42;
+    --radius: 20px;
+    --bar-h: 74px;
+    --serif: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; scroll-padding-top: 80px; }
+  body {
+    margin: 0;
+    font-family: var(--sans);
+    font-size: 17px;
+    line-height: 1.6;
+    color: var(--text);
+    background: var(--cream);
+    padding-bottom: calc(var(--bar-h) + env(safe-area-inset-bottom));
+    -webkit-font-smoothing: antialiased;
+  }
+  img, svg { display: block; max-width: 100%; }
+  a { color: inherit; }
+  h1, h2, h3 { font-family: var(--serif); line-height: 1.15; margin: 0; font-weight: 700; letter-spacing: -0.01em; }
+  h2 { font-size: clamp(30px, 6vw, 44px); color: var(--ink); }
+  h2 em, h1 em { font-style: italic; color: var(--gold); font-weight: 700; }
+  .light h2 em, .section-head h2 em { color: var(--gold-deep); }
+  .wrap { width: 100%; max-width: 1160px; margin: 0 auto; padding: 0 20px; }
+  .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+  :focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+  .eyebrow { display: inline-block; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold-deep); margin-bottom: 10px; }
+
+  /* Buttons */
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+    min-height: 56px; padding: 12px 24px; border-radius: 14px;
+    font: 700 17px/1.2 var(--sans); text-decoration: none; cursor: pointer; border: 0;
+    transition: transform .15s ease, box-shadow .15s ease, background .15s ease;
+  }
+  .btn svg { width: 22px; height: 22px; flex: none; }
+  .btn:hover { transform: translateY(-1px); }
+  .btn-gold { background: linear-gradient(180deg, var(--gold-2), var(--gold)); color: var(--ink); box-shadow: 0 8px 22px rgba(212,173,87,.32); }
+  .btn-gold:hover { box-shadow: 0 12px 28px rgba(212,173,87,.42); }
+  .btn-wa { background: var(--wa); color: #fff; box-shadow: 0 8px 22px rgba(31,154,82,.25); }
+  .btn-wa:hover { background: var(--wa-deep); }
+  .btn-ghost { background: transparent; color: var(--ink); border: 2px solid var(--line); }
+  .btn-ghost:hover { border-color: var(--gold); }
+  .btn .two { display: flex; flex-direction: column; align-items: flex-start; line-height: 1.15; }
+  .btn .two small { font-size: 12px; font-weight: 600; opacity: .75; letter-spacing: .02em; }
+
+  /* 1. Banner */
+  .banner {
+    background: linear-gradient(90deg, #b8923f, #e3c47c 50%, #b8923f);
+    color: var(--ink);
+    text-align: center;
+    padding: 11px 16px;
+  }
+  .banner p {
+    margin: 0; display: flex; align-items: center; justify-content: center; gap: 14px;
+    font: italic 700 clamp(17px, 4.6vw, 22px)/1.2 var(--serif); letter-spacing: .01em;
+  }
+  .banner p::before, .banner p::after { content: ""; height: 1px; width: clamp(18px, 8vw, 70px); background: rgba(31,27,24,.55); }
+
+  /* Top bar */
+  .topbar { position: sticky; top: 0; z-index: 40; background: rgba(31,27,24,.96); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); border-bottom: 1px solid rgba(212,173,87,.22); }
+  .topbar .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 66px; }
+  .who { display: flex; align-items: center; gap: 12px; text-decoration: none; min-width: 0; }
+  .avatar { width: 44px; height: 44px; border-radius: 50%; overflow: hidden; border: 2px solid var(--gold); background: #fff; flex: none; }
+  .avatar img { width: 100%; height: 100%; object-fit: cover; }
+  .who strong { display: block; color: var(--on-dark); font: 700 17px/1.2 var(--serif); }
+  .who span { display: block; color: var(--on-dark-muted); font-size: 12.5px; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .top-call { display: inline-flex; align-items: center; gap: 8px; background: var(--gold); color: var(--ink); text-decoration: none; font-weight: 700; font-size: 15px; padding: 10px 16px; border-radius: 999px; flex: none; }
+  .top-call svg { width: 18px; height: 18px; }
+  .top-call .long { display: none; }
+
+  /* 2. Hero */
+  .hero {
+    position: relative; overflow: hidden; color: var(--on-dark);
+    background:
+      radial-gradient(900px 500px at 85% 10%, rgba(212,173,87,.16), transparent 60%),
+      radial-gradient(700px 500px at 0% 100%, rgba(212,173,87,.08), transparent 60%),
+      var(--ink);
+    padding: 40px 0 0;
+  }
+  .hero-grid { display: grid; gap: 34px; align-items: center; }
+  .pill { display: inline-flex; align-items: center; gap: 8px; border: 1px solid rgba(212,173,87,.5); color: var(--gold-2); border-radius: 999px; padding: 6px 14px; font-size: 12.5px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+  .pill::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 0 4px rgba(212,173,87,.2); }
+  .hero h1 { color: #fff; font-size: clamp(38px, 9.5vw, 64px); margin: 18px 0 16px; line-height: 1.06; }
+  .hero .lead { color: var(--on-dark-muted); font-size: 18px; margin: 0 0 26px; max-width: 34em; }
+  .hero .lead strong { color: var(--on-dark); }
+  .hero-cta { display: grid; gap: 12px; }
+  .cb-link { display: inline-flex; align-items: center; gap: 6px; margin-top: 18px; color: var(--gold-2); font-weight: 600; font-size: 15.5px; text-decoration: none; border-bottom: 1px solid rgba(230,199,126,.4); padding-bottom: 2px; }
+  .cb-link svg { width: 16px; height: 16px; }
+
+  .photo { position: relative; border-radius: 26px; overflow: hidden; box-shadow: 0 30px 60px rgba(0,0,0,.45); border: 1px solid rgba(212,173,87,.28); aspect-ratio: 4 / 3.3; background: var(--ink-3); }
+  .photo > img { width: 100%; height: 100%; object-fit: cover; object-position: 52% 50%; }
+  .photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 45%, rgba(20,17,15,.55)); pointer-events: none; }
+  .agent-card {
+    position: absolute; left: 14px; right: 14px; bottom: 14px; z-index: 2;
+    display: flex; gap: 12px; align-items: center;
+    background: rgba(26,22,19,.78); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(212,173,87,.35); border-radius: 18px; padding: 12px 14px;
+  }
+  .agent-card .avatar { width: 52px; height: 52px; }
+  .agent-card strong { display: block; color: #fff; font: 700 18px/1.2 var(--serif); }
+  .agent-card .t { display: block; color: var(--gold-2); font-size: 13px; font-weight: 600; }
+  .agent-card .b { display: block; color: var(--on-dark-muted); font-size: 12px; line-height: 1.35; margin-top: 2px; }
+
+  .trust { margin-top: 40px; border-top: 1px solid rgba(212,173,87,.2); background: rgba(0,0,0,.18); }
+  .trust ul { list-style: none; margin: 0 auto; padding: 18px 20px; display: grid; grid-template-columns: 1fr 1fr; gap: 14px 18px; }
+  .trust li { display: flex; gap: 10px; align-items: flex-start; font-size: 14.5px; line-height: 1.35; color: var(--on-dark); font-weight: 600; }
+  .trust .tk { flex: none; width: 24px; height: 24px; border-radius: 50%; background: var(--gold); color: var(--ink); display: grid; place-items: center; }
+  .trust .tk svg { width: 14px; height: 14px; }
+
+  /* Sections */
+  .block { padding: 64px 0; }
+  .block.alt { background: var(--cream-2); }
+  .section-head { max-width: 640px; margin: 0 0 30px; }
+  .section-head p { color: var(--muted); margin: 12px 0 0; }
+
+  /* 3. Services */
+  .services { display: grid; gap: 14px; }
+  .service {
+    position: relative; display: flex; flex-direction: column; gap: 8px;
+    background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 22px; text-decoration: none; color: var(--text);
+    box-shadow: 0 1px 2px rgba(31,27,24,.04);
+    transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+  }
+  .service:hover { transform: translateY(-3px); box-shadow: 0 16px 34px rgba(31,27,24,.10); border-color: var(--gold); }
+  .service .ic { order: -1; width: 50px; height: 50px; border-radius: 14px; background: var(--ink); color: var(--gold); display: grid; place-items: center; margin-bottom: 6px; }
+  .service .ic svg { width: 26px; height: 26px; }
+  .service h3 { font-size: 21px; color: var(--ink); }
+  .service p { margin: 0; color: var(--muted); font-size: 16px; flex: 1; }
+  .service .go { display: inline-flex; align-items: center; gap: 6px; margin-top: 8px; font-weight: 700; font-size: 15px; color: var(--wa-deep); }
+  .service .go svg { width: 16px; height: 16px; transition: transform .18s ease; }
+  .service:hover .go svg { transform: translateX(3px); }
+  .service.urgent { background: radial-gradient(400px 220px at 100% 0%, rgba(212,173,87,.22), transparent 70%), var(--ink); border-color: var(--gold); color: var(--on-dark); }
+  .service.urgent h3 { color: #fff; }
+  .service.urgent p { color: var(--on-dark-muted); }
+  .service.urgent .ic { background: var(--gold); color: var(--ink); }
+  .service.urgent .go { color: var(--gold-2); }
+  .flag { position: absolute; top: 20px; right: 20px; background: var(--gold); color: var(--ink); font-size: 11px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; padding: 5px 10px; border-radius: 999px; }
+
+  /* 4. Why */
+  .why-grid { display: grid; gap: 28px; align-items: center; }
+  .why { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+  .why li { display: flex; gap: 14px; align-items: center; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 15px 18px; font-weight: 600; color: var(--ink); line-height: 1.35; }
+  .why .tk { flex: none; width: 30px; height: 30px; border-radius: 50%; background: var(--ink); color: var(--gold); display: grid; place-items: center; }
+  .why .tk svg { width: 16px; height: 16px; }
+  .quote { background: var(--ink); color: var(--on-dark); border-radius: 24px; padding: 30px 26px; position: relative; overflow: hidden; }
+  .quote::before { content: "\201C"; position: absolute; top: -18px; right: 18px; font: 700 150px/1 var(--serif); color: rgba(212,173,87,.18); }
+  .quote p { font: italic 400 clamp(21px, 4.6vw, 26px)/1.4 var(--serif); margin: 0 0 18px; color: #fff; position: relative; }
+  .quote span { color: var(--gold-2); font-weight: 700; font-size: 15px; }
+
+  /* 5. Steps */
+  .steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; counter-reset: step; }
+  .steps li { counter-increment: step; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px 22px; position: relative; }
+  .steps li::before { content: counter(step); display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; border: 2px solid var(--gold); color: var(--gold-deep); font: 700 22px/1 var(--serif); margin-bottom: 14px; background: #fff; }
+  .steps h3 { font-size: 21px; color: var(--ink); margin-bottom: 6px; }
+  .steps p { margin: 0; color: var(--muted); }
+
+  /* 6. Callback */
+  .cb-grid { display: grid; gap: 18px; align-items: start; }
+  .profile { background: radial-gradient(500px 300px at 100% 0%, rgba(212,173,87,.16), transparent 65%), var(--ink); color: var(--on-dark); border-radius: 24px; padding: 28px 24px; }
+  .profile-top { display: flex; gap: 16px; align-items: center; margin-bottom: 16px; }
+  .ring { width: 92px; height: 92px; border-radius: 50%; padding: 3px; background: linear-gradient(135deg, var(--gold-2), var(--gold-deep)); flex: none; }
+  .ring img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; background: #fff; }
+  .profile h3 { color: #fff; font-size: 26px; }
+  .profile .t { color: var(--gold-2); font-weight: 700; font-size: 15px; }
+  .profile .bio { color: var(--on-dark-muted); margin: 0 0 18px; }
+  .facts { margin: 0; display: grid; border-top: 1px solid rgba(212,173,87,.22); }
+  .facts div { display: grid; grid-template-columns: 120px 1fr; gap: 10px; padding: 11px 0; border-bottom: 1px solid rgba(212,173,87,.14); font-size: 15px; }
+  .facts dt { color: var(--on-dark-muted); }
+  .facts dd { margin: 0; color: #fff; font-weight: 600; overflow-wrap: anywhere; }
+  .facts a { color: var(--gold-2); text-decoration: none; }
+
+  .form-card { background: var(--card); border: 1px solid var(--line); border-radius: 24px; padding: 26px 22px; box-shadow: 0 18px 40px rgba(31,27,24,.07); }
+  .form-card h3 { font-size: 26px; color: var(--ink); }
+  .form-card .sub { color: var(--muted); margin: 6px 0 18px; font-size: 15.5px; }
+  .field { margin-bottom: 14px; }
+  .field label { display: block; font-weight: 700; font-size: 15px; margin-bottom: 6px; color: var(--ink); }
+  .field .opt { font-weight: 400; color: var(--muted); }
+  .field input, .field select, .field textarea {
+    width: 100%; font: 17px/1.4 var(--sans); color: var(--text);
+    background: #fff; border: 1.5px solid var(--line); border-radius: 12px; padding: 13px 14px; min-height: 52px;
+    -webkit-appearance: none; appearance: none;
+  }
+  .field select { background-image: linear-gradient(45deg, transparent 50%, var(--gold-deep) 50%), linear-gradient(135deg, var(--gold-deep) 50%, transparent 50%); background-position: calc(100% - 20px) 22px, calc(100% - 14px) 22px; background-size: 6px 6px; background-repeat: no-repeat; padding-right: 36px; }
+  .field textarea { min-height: 92px; resize: vertical; }
+  .field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--gold); box-shadow: 0 0 0 4px rgba(212,173,87,.2); }
+  .row2 { display: grid; gap: 0 14px; }
+  .form-btns { display: grid; gap: 10px; margin-top: 6px; }
+  .form-btns .btn { width: 100%; }
+  .privacy { font-size: 13.5px; color: var(--muted); margin: 14px 0 0; display: flex; gap: 8px; align-items: flex-start; }
+  .privacy svg { width: 16px; height: 16px; flex: none; margin-top: 2px; color: var(--gold-deep); }
+  .form-note { display: none; margin-top: 12px; padding: 12px 14px; border-radius: 12px; background: var(--gold-soft); font-size: 15px; }
+  .form-note.show { display: block; }
+
+  /* 7. FAQ */
+  .faq { display: grid; gap: 10px; max-width: 820px; }
+  .faq details { background: var(--card); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; }
+  .faq summary { list-style: none; cursor: pointer; padding: 18px 56px 18px 20px; font: 700 18px/1.35 var(--serif); color: var(--ink); position: relative; }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::after { content: "+"; position: absolute; right: 18px; top: 50%; transform: translateY(-50%); width: 28px; height: 28px; border-radius: 50%; background: var(--cream-2); color: var(--gold-deep); display: grid; place-items: center; font: 400 22px/1 var(--sans); transition: transform .2s ease; }
+  .faq details[open] summary::after { content: "\2212"; background: var(--ink); color: var(--gold); }
+  .faq details p { margin: 0; padding: 0 20px 18px; color: var(--muted); }
+
+  /* 8. Contact / closing CTA */
+  .closing { background: radial-gradient(800px 400px at 50% 0%, rgba(212,173,87,.18), transparent 65%), var(--ink); color: var(--on-dark); text-align: center; padding: 70px 0; }
+  .closing h2 { color: #fff; }
+  .closing h2 em { color: var(--gold); }
+  .closing .lead { color: var(--on-dark-muted); max-width: 34em; margin: 14px auto 26px; }
+  .closing-cta { display: grid; gap: 12px; max-width: 520px; margin: 0 auto; }
+  .contact { list-style: none; padding: 0; margin: 34px auto 0; display: grid; gap: 10px; max-width: 900px; text-align: left; }
+  .contact a, .contact .item { display: flex; gap: 12px; align-items: center; text-decoration: none; background: rgba(255,255,255,.04); border: 1px solid rgba(212,173,87,.22); border-radius: 16px; padding: 14px 16px; color: var(--on-dark); }
+  .contact a:hover { border-color: var(--gold); }
+  .contact .ic { width: 40px; height: 40px; border-radius: 12px; background: rgba(212,173,87,.14); color: var(--gold); display: grid; place-items: center; flex: none; }
+  .contact .ic svg { width: 20px; height: 20px; }
+  .contact small { display: block; color: var(--on-dark-muted); font-size: 12.5px; }
+  .contact strong { display: block; font-size: 15.5px; overflow-wrap: anywhere; }
+
+  /* 9. Footer */
+  footer { background: #171411; color: var(--on-dark-muted); padding: 34px 0 30px; font-size: 14px; border-top: 1px solid rgba(212,173,87,.2); }
+  footer .legal p { margin: 0 0 4px; }
+  footer .legal p:first-child { color: var(--on-dark); font-weight: 700; }
+  footer a { color: var(--gold-2); text-decoration: none; }
+  footer .disclaimer { margin: 18px 0 0; padding-top: 16px; border-top: 1px solid rgba(255,255,255,.08); font-size: 13px; line-height: 1.6; }
+
+  /* Sticky mobile bar */
+  .sticky-bar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 50;
+    display: grid; grid-template-columns: 1.45fr 1fr; gap: 10px;
+    padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
+    background: rgba(31,27,24,.97); border-top: 1px solid rgba(212,173,87,.35);
+    backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+  }
+  .sticky-bar .btn { min-height: 52px; padding: 10px 12px; font-size: 16px; border-radius: 12px; }
+
+  @media (max-width: 359px) {
+    .sticky-bar { grid-template-columns: 1fr; }
+    .sticky-bar .btn-wa { display: none; }
+    .trust ul { grid-template-columns: 1fr; }
+    .top-call .short { display: none; }
+  }
+  @media (min-width: 560px) {
+    .hero-cta, .closing-cta { grid-template-columns: 1fr 1fr; }
+    .row2 { grid-template-columns: 1fr 1fr; }
+    .form-btns { grid-template-columns: 1.3fr 1fr; }
+    .contact { grid-template-columns: 1fr 1fr; }
+    .top-call .short { display: none; }
+    .top-call .long { display: inline; }
+  }
+  @media (min-width: 720px) {
+    .services { grid-template-columns: 1fr 1fr; }
+    .steps { grid-template-columns: repeat(3, 1fr); }
+    .trust ul { grid-template-columns: repeat(4, 1fr); }
+    .why { grid-template-columns: 1fr 1fr; }
+  }
+  @media (min-width: 960px) {
+    body { padding-bottom: 0; font-size: 18px; }
+    .sticky-bar { display: none; }
+    .hero { padding-top: 64px; }
+    .hero-grid { grid-template-columns: 1.08fr 1fr; gap: 56px; }
+    .photo { aspect-ratio: 4 / 4.4; }
+    .services { grid-template-columns: repeat(4, 1fr); }
+    .why-grid { grid-template-columns: 1fr 1.4fr; gap: 40px; }
+    .cb-grid { grid-template-columns: 1fr 1.15fr; gap: 24px; }
+    .block { padding: 92px 0; }
+    .contact { grid-template-columns: repeat(4, 1fr); }
+    .agent-card { left: 20px; right: auto; bottom: 20px; max-width: 360px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; scroll-behavior: auto !important; }
+  }
+</style>
+</head>
+<body>
+
+<!-- Shared icons -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1L6.6 10.8z"/></symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.26 8.26 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.69 8.24-8.23 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 6h18v12H3z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 7l9 6 9-6"/></symbol>
+    <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.2" fill="currentColor"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></symbol>
+    <!-- service icons (stroke) -->
+    <symbol id="s-globe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.9 5.6 3.9 9s-1.3 6.4-3.9 9c-2.6-2.6-3.9-5.6-3.9-9S9.4 5.6 12 3z"/></g></symbol>
+    <symbol id="s-refi" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 0 0-14.5-4.6L4 8"/><path d="M4 4v4h4"/><path d="M4 13a8 8 0 0 0 14.5 4.6L20 16"/><path d="M20 20v-4h-4"/></g></symbol>
+    <symbol id="s-home" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 11 12 4l8.5 7"/><path d="M5.5 9.5V20h13V9.5"/><path d="M12 17.2s-3-1.9-3-3.9a1.6 1.6 0 0 1 3-.8 1.6 1.6 0 0 1 3 .8c0 2-3 3.9-3 3.9z"/></g></symbol>
+    <symbol id="s-key" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4"/><path d="M10.8 12.2 20 3M16 7l2.5 2.5M18.5 4.5 21 7"/></g></symbol>
+    <symbol id="s-building" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V5l8-2v18M12 8h8v13M2.5 21h19"/><path d="M7 8h2M7 12h2M7 16h2M15 12h2M15 16h2"/></g></symbol>
+    <symbol id="s-cal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4M9 15l2 2 4-4"/></g></symbol>
+    <symbol id="s-layers" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 21 8l-9 5-9-5 9-5z"/><path d="m3 12 9 5 9-5"/><path d="m3 16 9 5 9-5"/></g></symbol>
+    <symbol id="s-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9.5 2.5h5"/></g></symbol>
+  </defs>
+</svg>
+
+<!-- 1. Top banner -->
+<div class="banner" role="banner">
+  <p>Experience and Honest Advice</p>
+</div>
+
+<div class="topbar">
+  <div class="wrap">
+    <a class="who" href="#top" aria-label="Sunil Chopra, back to top">
+      <span class="avatar"><img src="sunil-chopra.jpg" alt="" width="600" height="600"></span>
+      <span><strong>Sunil Chopra</strong><span>Mortgage Agent (Level 2) · Brampton &amp; GTA</span></span>
+    </a>
+    <a class="top-call" href="tel:+14372209530"><svg aria-hidden="true"><use href="#i-phone"/></svg><span class="short">Call</span><span class="long">Call 437-220-9530</span></a>
+  </div>
+</div>
+
+<main id="top">
+  <!-- 2. Header -->
+  <header class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="pill">Brampton &amp; the GTA</span>
+        <h1>Your mortgage, <em>sorted</em> — without the runaround.</h1>
+        <p class="lead">Buying your first home in Canada, renewing, refinancing, or closing on a tight deadline? Talk directly with <strong>Sunil Chopra, Mortgage Agent (Level 2)</strong>, and review your options in plain language. <strong>Free consultation</strong>, no obligation.</p>
+        <div class="hero-cta">
+          <a class="btn btn-gold" href="tel:+14372209530"><svg aria-hidden="true"><use href="#i-phone"/></svg><span class="two"><small>Call now</small>437-220-9530</span></a>
+          <a class="btn btn-wa" href="https://wa.me/14372209530?text=Hello%20Sunil%2C%20I%20have%20a%20mortgage%20question.%20Please%20call%20me%20back." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Message on WhatsApp</a>
+        </div>
+        <a class="cb-link" href="#callback">Prefer a set time? Request a callback <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="photo">
+        <img src="house.jpg" alt="A family home in a quiet suburban neighbourhood" width="1283" height="765" fetchpriority="high">
+        <div class="agent-card">
+          <span class="avatar"><img src="sunil-chopra.jpg" alt="Sunil Chopra" width="600" height="600"></span>
+          <span>
+            <strong>Sunil Chopra</strong>
+            <span class="t">Mortgage Agent (Level 2) · Licence M20000470</span>
+            <span class="b">MA Mortgage Architects Inc. operating as Mortgage Architects</span>
+          </span>
+        </div>
+      </div>
+    </div>
+    <div class="trust">
+      <ul class="wrap">
+        <li><span class="tk"><svg aria-hidden="true"><use href="#i-check"/></svg></span>Licensed Mortgage Agent (Level 2)</li>
+        <li><span class="tk"><svg aria-hidden="true"><use href="#i-check"/></svg></span>Serving Brampton &amp; the GTA</li>
+        <li><span class="tk"><svg aria-hidden="true"><use href="#i-check"/></svg></span>Free consultation, no obligation</li>
+        <li><span class="tk"><svg aria-hidden="true"><use href="#i-check"/></svg></span>Talk to Sunil directly, by call or WhatsApp</li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- 3. Services -->
+  <section class="block" id="services" aria-labelledby="services-h">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Mortgage services</span>
+        <h2 id="services-h">What do you need <em>help</em> with?</h2>
+        <p>Tap a service to message Sunil on WhatsApp with your question ready to send. Eligibility and terms are subject to lender approval.</p>
+      </div>
+      <div class="services">
+        <a class="service" target="_blank" rel="noopener" href="https://wa.me/14372209530?text=Hello%20Sunil%2C%20I%20am%20new%20to%20Canada%20and%20need%20help%20with%20a%20mortgage.%20Please%20call%20me%20back.">
+          <span class="num sr-only">1</span>
+          <h3>New to Canada Mortgage</h3>
+          <span class="ic" aria-hidden="true"><svg><use href="#s-globe"/></svg></span>
+          <p>New in Canada? Mortgage options explained step by step.</p>
+          <span class="go">Ask on WhatsApp <svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
+        </a>
+        <a class="service" target="_blank" rel="noopener" href="https://wa.me/14372209530?text=Hello%20Sunil%2C%20I%20need%20help%20with%20a%20Refinance.%20Please%20call%20me%20back.">
+          <span class="num sr-only">2</span>
+          <h3>Refinance</h3>
+          <span class="ic" aria-hidden="true"><svg><use href="#s-refi"/></svg></span>
+          <p>Use your home equity or change your current mortgage.</p>
+          <span class="go">Ask on WhatsApp <svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
+        </a>
+        <a class="service" target="_blank" rel="noopener" href="https://wa.me/14372209530?text=Hello%20Sunil%2C%20I%20need%20information%20about%20a%20Reverse%20Mortgage%20(55%2B).%20Please%20call%20me%20back.">
+          <span class="num sr-only">3</span>
+          <h3>Reverse Mortgage (55+)</h3>
+          <span class="ic" aria-hidden="true"><svg><use href="#s-home"/></svg></span>
+          <p>Age 55 or older? Access home equity with no monthly mortgage payment required.</p>
+          <span class="go">Ask on WhatsApp <svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
+        </a>
+        <a class="service" target="_blank" rel="noopener" href="https://wa.me/14372209530?text=Hello%20Sunil%2C%20I%20need%20help%20with%20a%20Private%20Mortgage%20(first%20or%20second).%20Please%20call%20me%20back.">
+          <span class="num sr-only">4</span>
+          <h3>Private Mortgages – First and Second</h3>
+          <span class="ic" aria-hidden="true"><svg><use href="#s-key"/></svg></span>
+          <p>First and second private mortgages when bank options do not fit.</p>
+          <span class="go">Ask on WhatsApp <svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
+        </a>
+        <a class="service" target="_blank" rel="noopener" href="https://wa.me/14372209530?text=Hello%20Sunil%2C%20I%20need%20help%20with%20a%20Commercial%20Mortgage.%20Please%20call%20me%20back.">
+          <span class="num sr-only">5</span>
+          <h3>Commercial Mortgage</h3>
+          <span class="ic" aria-hidden="true"><svg><use href="#s-building"/></svg></span>
+          <p>Financing for commercial and investment properties.</p>
+          <span class="go">Ask on WhatsApp <svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
+        </a>
+        <a class="service" target="_blank" rel="noopener" href="https://wa.me/14372209530?text=Hello%20Sunil%2C%20I%20need%20help%20with%20my%20mortgage%20Renewal.%20Please%20call%20me%20back.">
+          <span class="num sr-only">6</span>
+          <h3>Renewal</h3>
+          <span class="ic" aria-hidden="true"><svg><use href="#s-cal"/></svg></span>
+          <p>Your term is ending? Review your options before you sign again.</p>
+          <span class="go">Ask on WhatsApp <svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
+        </a>
+        <a class="service" target="_blank" rel="noopener" href="https://wa.me/14372209530?text=Hello%20Sunil%2C%20I%20need%20help%20with%20Debt%20Consolidation.%20Please%20call%20me%20back.">
+          <span class="num sr-only">7</span>
+          <h3>Debt Consolidation</h3>
+          <span class="ic" aria-hidden="true"><svg><use href="#s-layers"/></svg></span>
+          <p>Combine high-interest debts into one manageable payment, if it makes sense for you.</p>
+          <span class="go">Ask on WhatsApp <svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
+        </a>
+        <a class="service urgent" target="_blank" rel="noopener" href="https://wa.me/14372209530?text=Hello%20Sunil%2C%20my%20closing%20is%20coming%20up%20soon%20and%20I%20need%20urgent%20help.%20Please%20call%20me%20back.">
+          <span class="num sr-only">8</span>
+          <h3>Last-Minute Closing</h3>
+          <span class="flag">Time-sensitive</span>
+          <span class="ic" aria-hidden="true"><svg><use href="#s-clock"/></svg></span>
+          <p>Closing soon and stuck? Call right away – we will review what is possible.</p>
+          <span class="go">Message now <svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Why work with Sunil -->
+  <section class="block alt" aria-labelledby="why-h">
+    <div class="wrap why-grid">
+      <div>
+        <div class="section-head">
+          <span class="eyebrow">Why clients call</span>
+          <h2 id="why-h">Why work with <em>Sunil</em></h2>
+        </div>
+        <div class="quote">
+          <p>Every situation is different. Your options are explained in plain language, so you can make the choice that is right for your family.</p>
+          <span>Sunil’s approach</span>
+        </div>
+      </div>
+      <ul class="why">
+        <li><span class="tk"><svg aria-hidden="true"><use href="#i-check"/></svg></span>Experience helping clients with mortgages since 2019</li>
+        <li><span class="tk"><svg aria-hidden="true"><use href="#i-check"/></svg></span>Honest advice in plain language</li>
+        <li><span class="tk"><svg aria-hidden="true"><use href="#i-check"/></svg></span>Your options explained before you decide</li>
+        <li><span class="tk"><svg aria-hidden="true"><use href="#i-check"/></svg></span>Help for newcomers to Canada</li>
+        <li><span class="tk"><svg aria-hidden="true"><use href="#i-check"/></svg></span>Help for self-employed people and credit challenges</li>
+        <li><span class="tk"><svg aria-hidden="true"><use href="#i-check"/></svg></span>Fast response on call or WhatsApp</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 5. How it works -->
+  <section class="block" aria-labelledby="how-h">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">How it works</span>
+        <h2 id="how-h">Three simple <em>steps</em></h2>
+      </div>
+      <ol class="steps">
+        <li><h3>Call or WhatsApp</h3><p>Reach Sunil at 437-220-9530 by phone or WhatsApp. You talk to him directly.</p></li>
+        <li><h3>We review your situation and options</h3><p>Sunil looks at your situation and explains your options in plain language.</p></li>
+        <li><h3>You decide – no obligation</h3><p>Take your time. The choice is always yours.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 6. Request a Callback -->
+  <section class="block alt" id="callback" aria-labelledby="cb-h">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Free consultation</span>
+        <h2 id="cb-h">Request a <em>callback</em></h2>
+        <p>Leave your details and Sunil will call you back at a time that suits you.</p>
+      </div>
+      <div class="cb-grid">
+        <aside class="profile" aria-label="About Sunil Chopra">
+          <div class="profile-top">
+            <span class="ring"><img src="sunil-chopra.jpg" alt="Sunil Chopra, Mortgage Agent (Level 2)" width="600" height="600" loading="lazy"></span>
+            <div>
+              <h3>Sunil Chopra</h3>
+              <span class="t">Mortgage Agent (Level 2)</span>
+            </div>
+          </div>
+          <p class="bio">Sunil has helped clients with mortgages since 2019. He takes the time to understand your situation, explains your options in plain language, and lets you decide with no pressure.</p>
+          <dl class="facts">
+            <div><dt>Brokerage</dt><dd>MA Mortgage Architects Inc. operating as Mortgage Architects</dd></div>
+            <div><dt>Brokerage licence</dt><dd>#12728</dd></div>
+            <div><dt>Agent licence</dt><dd>M20000470</dd></div>
+            <div><dt>Phone / WhatsApp</dt><dd><a href="tel:+14372209530">437-220-9530</a></dd></div>
+            <div><dt>Email</dt><dd><a href="mailto:mortgageagent2008@gmail.com">mortgageagent2008@gmail.com</a></dd></div>
+            <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/sunilchopra0077/" target="_blank" rel="noopener">@sunilchopra0077</a></dd></div>
+            <div><dt>Area</dt><dd>Brampton and the GTA, Ontario</dd></div>
+          </dl>
+        </aside>
+
+        <form class="form-card" id="cb-form" action="mailto:mortgageagent2008@gmail.com" method="post" enctype="text/plain" novalidate>
+          <h3>Tell Sunil what you need</h3>
+          <p class="sub">It opens WhatsApp with your details ready. Just tap send.</p>
+          <div class="row2">
+            <div class="field">
+              <label for="f-name">Full name</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="f-phone">Phone number</label>
+              <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required>
+            </div>
+          </div>
+          <div class="row2">
+            <div class="field">
+              <label for="f-service">Service needed</label>
+              <select id="f-service" name="service" required>
+                <option value="" selected disabled>Choose a service</option>
+                <option>New to Canada Mortgage</option>
+                <option>Refinance</option>
+                <option>Reverse Mortgage (55+)</option>
+                <option>Private Mortgages – First and Second</option>
+                <option>Commercial Mortgage</option>
+                <option>Renewal</option>
+                <option>Debt Consolidation</option>
+                <option>Last-Minute Closing</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="f-time">Best time to call</label>
+              <select id="f-time" name="time" required>
+                <option value="" selected disabled>Choose a time</option>
+                <option>Morning</option>
+                <option>Afternoon</option>
+                <option>Evening</option>
+                <option>Anytime</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="f-msg">Anything Sunil should know <span class="opt">(optional)</span></label>
+            <textarea id="f-msg" name="message" maxlength="500"></textarea>
+          </div>
+          <div class="form-btns">
+            <button class="btn btn-wa" type="submit"><svg aria-hidden="true"><use href="#i-wa"/></svg>Request a Callback</button>
+            <button class="btn btn-ghost" type="button" id="cb-email"><svg aria-hidden="true"><use href="#i-mail"/></svg>Send by Email</button>
+          </div>
+          <p class="privacy"><svg aria-hidden="true"><use href="#i-lock"/></svg>Your details are used only to contact you about your mortgage enquiry.</p>
+          <div class="form-note" id="cb-note" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. FAQ -->
+  <section class="block" aria-labelledby="faq-h">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Common questions</span>
+        <h2 id="faq-h">Before you <em>call</em></h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>I am new to Canada. Can I still get a mortgage?</summary>
+          <p>Possibly, depending on your status, income, down payment and credit. Call to review your situation.</p>
+        </details>
+        <details>
+          <summary>My bank said no. Do I have other options?</summary>
+          <p>Sometimes. Private and alternative options may exist, each with its own cost and terms, explained before you decide.</p>
+        </details>
+        <details>
+          <summary>What is a reverse mortgage?</summary>
+          <p>For homeowners 55+, it lets you access home equity without required monthly mortgage payments. Interest and terms apply; full details are explained first.</p>
+        </details>
+        <details>
+          <summary>Should I renew with my current lender?</summary>
+          <p>Review your options before signing. A short call can show whether renewing or switching fits you better.</p>
+        </details>
+        <details>
+          <summary>How fast can you help with a closing?</summary>
+          <p>It depends on your documents and the lender. Call as early as possible so we can review what is realistic.</p>
+        </details>
+        <details>
+          <summary>Does it cost anything to talk?</summary>
+          <p>The first conversation is a free consultation with no obligation.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Contact -->
+  <section class="closing" id="contact" aria-labelledby="contact-h">
+    <div class="wrap">
+      <span class="eyebrow" style="color:var(--gold-2)">Contact Sunil</span>
+      <h2 id="contact-h">Ready to talk it <em>through?</em></h2>
+      <p class="lead">A quick call is often the easiest way to see your options. Free consultation, no obligation.</p>
+      <div class="closing-cta">
+        <a class="btn btn-gold" href="tel:+14372209530"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call 437-220-9530</a>
+        <a class="btn btn-wa" href="https://wa.me/14372209530?text=Hello%20Sunil%2C%20I%20have%20a%20mortgage%20question.%20Please%20call%20me%20back." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Message on WhatsApp</a>
+      </div>
+      <ul class="contact">
+        <li><a href="tel:+14372209530"><span class="ic"><svg aria-hidden="true"><use href="#i-phone"/></svg></span><span><small>Phone / WhatsApp</small><strong>437-220-9530</strong></span></a></li>
+        <li><a href="mailto:mortgageagent2008@gmail.com"><span class="ic"><svg aria-hidden="true"><use href="#i-mail"/></svg></span><span><small>Email</small><strong>mortgageagent2008@gmail.com</strong></span></a></li>
+        <li><a href="https://www.instagram.com/sunilchopra0077/" target="_blank" rel="noopener"><span class="ic"><svg aria-hidden="true"><use href="#i-ig"/></svg></span><span><small>Instagram</small><strong>@sunilchopra0077</strong></span></a></li>
+        <li><div class="item"><span class="ic"><svg aria-hidden="true"><use href="#i-pin"/></svg></span><span><small>Service area</small><strong>Brampton / GTA, Ontario</strong></span></div></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<!-- 9. Footer -->
+<footer>
+  <div class="wrap">
+    <div class="legal">
+      <p>Sunil Chopra, Mortgage Agent (Level 2), licence M20000470</p>
+      <p>MA Mortgage Architects Inc. operating as Mortgage Architects, brokerage licence #12728</p>
+      <p>Call / WhatsApp: <a href="tel:+14372209530">437-220-9530</a> | Email: <a href="mailto:mortgageagent2008@gmail.com">mortgageagent2008@gmail.com</a></p>
+    </div>
+    <p class="disclaimer">Disclaimer: This page is for general information only and is not financial advice or a commitment to lend. All mortgages are subject to lender approval, qualification, and terms and conditions. Rates and programs can change without notice. Please speak with Sunil Chopra about your specific situation before making a decision.</p>
+  </div>
+</footer>
+
+<!-- Sticky Call / WhatsApp bar (mobile) -->
+<nav class="sticky-bar" aria-label="Quick contact">
+  <a class="btn btn-gold" href="tel:+14372209530"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call 437-220-9530</a>
+  <a class="btn btn-wa" href="https://wa.me/14372209530" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>
+</nav>
+
+<script>
+  // Callback form: opens WhatsApp (or email) with the details pre-filled. Nothing is stored or sent anywhere else.
+  (function () {
+    var form = document.getElementById('cb-form');
+    var note = document.getElementById('cb-note');
+    var emailBtn = document.getElementById('cb-email');
+    var PHONE = '14372209530';
+    var EMAIL = 'mortgageagent2008@gmail.com';
+
+    function collect() {
+      var d = {
+        name: form.name.value.trim(),
+        phone: form.phone.value.trim(),
+        service: form.service.value,
+        time: form.time.value,
+        msg: form.message.value.trim()
+      };
+      var missing = [];
+      if (!d.name) missing.push(form.name);
+      if (!d.phone) missing.push(form.phone);
+      if (!d.service) missing.push(form.service);
+      if (!d.time) missing.push(form.time);
+      if (missing.length) {
+        note.textContent = 'Please fill in your name, phone number, service and best time to call.';
+        note.classList.add('show');
+        missing[0].focus();
+        return null;
+      }
+      d.text = 'Hello Sunil, I would like a callback.\n\n' +
+        'Name: ' + d.name + '\n' +
+        'Phone: ' + d.phone + '\n' +
+        'Service needed: ' + d.service + '\n' +
+        'Best time to call: ' + d.time +
+        (d.msg ? '\nMessage: ' + d.msg : '') +
+        '\n\nPlease call me back.';
+      d.mailUrl = 'mailto:' + EMAIL +
+        '?subject=' + encodeURIComponent('Callback request: ' + d.service) +
+        '&body=' + encodeURIComponent(d.text);
+      return d;
+    }
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var d = collect();
+      if (!d) return;
+      var waUrl = 'https://wa.me/' + PHONE + '?text=' + encodeURIComponent(d.text);
+      var win = null;
+      try { win = window.open(waUrl, '_blank'); } catch (err) { win = null; }
+      if (win) {
+        try { win.opener = null; } catch (err) {}
+      } else {
+        // WhatsApp could not open (blocked): fall back to email.
+        window.location.href = d.mailUrl;
+      }
+      note.innerHTML = 'WhatsApp should open with your details ready. Just tap send. ' +
+        'WhatsApp didn\u2019t open? <a href="' + d.mailUrl.replace(/"/g, '&quot;') + '">Send by email instead</a>.';
+      note.classList.add('show');
+    });
+
+    emailBtn.addEventListener('click', function () {
+      var d = collect();
+      if (!d) return;
+      window.location.href = d.mailUrl;
+      note.textContent = 'Your email app should open with your details ready. Just tap send.';
+      note.classList.add('show');
+    });
+  })();
+</script>
+</body>
+</html>
